@@ -166,6 +166,7 @@
 | [0733-flood-fill](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1584-min-cost-to-connect-all-points](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/1584-min-cost-to-connect-all-points) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Divide and Conquer
 |  |
@@ -190,6 +191,7 @@
 | ------- |
 | [0200-number-of-islands](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0547-number-of-provinces) |
+| [1584-min-cost-to-connect-all-points](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/1584-min-cost-to-connect-all-points) |
 ## Matrix
 |  |
 | ------- |
@@ -208,6 +210,7 @@
 | ------- |
 | [0207-course-schedule](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0547-number-of-provinces) |
+| [1584-min-cost-to-connect-all-points](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/1584-min-cost-to-connect-all-points) |
 ## Topological Sort
 |  |
 | ------- |
@@ -232,4 +235,20 @@
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Minimum Spanning Tree
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/1584-min-cost-to-connect-all-points) |
+## Prim's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/1584-min-cost-to-connect-all-points) |
+## Kruskal's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/1584-min-cost-to-connect-all-points) |
+## Borůvka's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/1584-min-cost-to-connect-all-points) |
 <!---LeetCode Topics End-->
