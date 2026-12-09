@@ -20,6 +20,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Math
 |  |
 | ------- |
@@ -100,6 +101,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0733-flood-fill) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Binary Tree
 |  |
 | ------- |
@@ -141,6 +143,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0733-flood-fill) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0994-rotting-oranges](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0994-rotting-oranges) |
 ## DP on Trees
 |  |
@@ -210,6 +213,7 @@
 | ------- |
 | [0207-course-schedule](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0547-number-of-provinces) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1584-min-cost-to-connect-all-points](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/1584-min-cost-to-connect-all-points) |
 ## Topological Sort
 |  |
@@ -251,4 +255,12 @@
 |  |
 | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/1584-min-cost-to-connect-all-points) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
+## Shortest Path
+|  |
+| ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
 <!---LeetCode Topics End-->
