@@ -19,11 +19,13 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0070-climbing-stairs](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0070-climbing-stairs) |
 | [0292-nim-game](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0292-nim-game) |
 | [0836-rectangle-overlap](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0836-rectangle-overlap) |
 ## Brainteaser
@@ -263,4 +265,8 @@
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
