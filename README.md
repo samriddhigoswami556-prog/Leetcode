@@ -23,6 +23,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0213-house-robber-ii) |
+| [0746-min-cost-climbing-stairs](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Math
 |  |
@@ -173,6 +174,7 @@
 | [0200-number-of-islands](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0213-house-robber-ii) |
 | [0733-flood-fill](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0733-flood-fill) |
+| [0746-min-cost-climbing-stairs](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0994-rotting-oranges](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1584-min-cost-to-connect-all-points](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/1584-min-cost-to-connect-all-points) |
