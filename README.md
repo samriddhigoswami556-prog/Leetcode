@@ -15,6 +15,7 @@
 | [0165-compare-version-numbers](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0165-compare-version-numbers) |
 | [0242-valid-anagram](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0242-valid-anagram) |
 | [1021-remove-outermost-parentheses](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/1021-remove-outermost-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 ## Dynamic Programming
 |  |
 | ------- |
