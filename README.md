@@ -108,6 +108,7 @@
 | [0662-maximum-width-of-binary-tree](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0733-flood-fill) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1192-critical-connections-in-a-network](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/1192-critical-connections-in-a-network) |
 ## Binary Tree
 |  |
 | ------- |
@@ -224,6 +225,7 @@
 | [0207-course-schedule](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0547-number-of-provinces) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1192-critical-connections-in-a-network](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/1192-critical-connections-in-a-network) |
 | [1584-min-cost-to-connect-all-points](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/1584-min-cost-to-connect-all-points) |
 ## Topological Sort
 |  |
@@ -277,4 +279,12 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0070-climbing-stairs) |
+## Biconnected Component
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/1192-critical-connections-in-a-network) |
+## Bridge (Graph)
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/1192-critical-connections-in-a-network) |
 <!---LeetCode Topics End-->
