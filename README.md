@@ -21,6 +21,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0062-unique-paths](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0198-house-robber) |
@@ -172,6 +173,7 @@
 ## Array
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0063-unique-paths-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0198-house-robber](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0198-house-robber) |
@@ -210,6 +212,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0063-unique-paths-ii) |
 | [0200-number-of-islands](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0994-rotting-oranges) |
