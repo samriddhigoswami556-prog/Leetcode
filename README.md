@@ -20,6 +20,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0062-unique-paths](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0198-house-robber) |
@@ -29,6 +30,7 @@
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0070-climbing-stairs) |
 | [0292-nim-game](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0292-nim-game) |
 | [0836-rectangle-overlap](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0836-rectangle-overlap) |
@@ -287,4 +289,8 @@
 |  |
 | ------- |
 | [1192-critical-connections-in-a-network](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/1192-critical-connections-in-a-network) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/samriddhigoswami556-prog/Leetcode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
